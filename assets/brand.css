@@ -312,3 +312,29 @@ html[lang="ar"] .date { text-align: right; }
   color: var(--muted);
   font-size: 14px;
 }
+
+/* Official company record, using the site's existing navy and gold palette. */
+.registry-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(210px, .4fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+  margin-top: 40px;
+  padding: clamp(22px, 3vw, 34px);
+  background: var(--soft-panel);
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--gold);
+  scroll-margin-top: 100px;
+}
+.registry-card h3 { margin: 0 0 12px; font-size: 23px; line-height: 1.5; }
+.registry-card p { margin: 0; color: var(--muted); font-size: 14px; }
+.registry-card .kicker { margin-bottom: 8px; color: var(--dark-gold); font-size: 10px; }
+.registry-card .registry-name { margin-top: 14px; font-size: 12px; }
+.registry-proof { min-width: 0; border-inline-start: 1px solid var(--line); padding-inline-start: 24px; }
+.registry-label { display: block; font-size: 10px; color: var(--muted); }
+.registry-proof strong { display: block; font: 26px/1.6 Georgia, serif; color: var(--ink); }
+.registry-proof a { margin-top: 12px; color: var(--dark-gold); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .registry-card { grid-template-columns: minmax(0, 1fr); }
+  .registry-proof { border-inline-start: 0; border-top: 1px solid var(--line); padding-inline-start: 0; padding-top: 18px; }
+}
